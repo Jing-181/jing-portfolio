@@ -11,19 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/site.css?v=20261108">
 <style>
-/* 下载选项沿用履历页的纸色、绛红与字体。 */
-.resume-export { margin: 0; max-width: 440px; width: 100%; }
-.resume-export summary { cursor: pointer; width: max-content; list-style: none; }
-.resume-export summary::-webkit-details-marker { display: none; }
-.resume-export summary::after { content: '⌄'; margin-left: 9px; }
-.resume-export[open] summary::after { content: '⌃'; }
-.resume-export-list { margin-top: 10px; padding: 3px 12px; border: 1px solid var(--line-strong); border-radius: 4px; background: var(--card); }
-.resume-export-list a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 2px; }
-.resume-export-list a + a { border-top: 1px solid var(--line); }
-.resume-export-list a:hover strong, .resume-export-list a:focus-visible strong { color: var(--accent); }
-.resume-export-list strong { display: block; font-family: var(--serif); }
-.resume-export-list small { color: var(--ink-soft); font-size: .79rem; }
-.resume-export-list .export-pages { white-space: nowrap; color: var(--accent); font-size: .75rem; }
+/* PDF 作为联系区的辅助链接，允许在窄窗口自然换行。 */
+.resume-export { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 14px; margin-top: 24px; color: var(--ink-soft); font-size: 13px; }
+.resume-export a { text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.resume-export a:hover, .resume-export a:focus-visible { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -77,18 +68,17 @@
       + '<div class="hero-role rv">' + h.role + '</div>'
       + '<p class="hero-desc rv">' + h.desc + '</p>'
       + '<div class="hero-tags rv">' + join(h.tags, function (t) { return '<span>' + esc(t) + '</span>'; }) + '</div>'
-      + '<div class="hero-links rv"><a class="btn btn-solid" href="#projects">查看项目 ↓</a><a class="btn btn-ghost" href="#contact">联系我</a>' + resumeExport() + '</div>'
+      + '<div class="hero-links rv"><a class="btn btn-solid" href="#projects">查看项目 ↓</a><a class="btn btn-ghost" href="#contact">联系我</a></div>'
       + '</div><div class="hero-vertical rv"><span>' + motto + '</span><span class="v-sub">' + esc(h.mottoSub) + '</span></div>'
       + '</div></header>';
   }
 
   function resumeExport() {
-    // 原生 details 可用键盘展开；每个版本都是直接下载链接。
-    return '<details class="resume-export"><summary class="btn btn-ghost">下载简历 PDF</summary><div class="resume-export-list">'
-      + '<a href="../downloads/resume-portfolio.pdf" download="潘静-简历-个人志版.pdf"><span><strong>个人志版</strong><small>纸感底色、绛红印章与编号项目卡</small></span><span class="export-pages">2 页 ↓</span></a>'
-      + '<a href="../downloads/resume.pdf" download="潘静-简历-标准投递版.pdf"><span><strong>标准投递版</strong><small>白底单栏，保留完整精选项目</small></span><span class="export-pages">2 页 ↓</span></a>'
-      + '<a href="../downloads/resume-compact.pdf" download="潘静-简历-精简版.pdf"><span><strong>精简版</strong><small>核心经历、技术能力与三个代表项目</small></span><span class="export-pages">1 页 ↓</span></a>'
-      + '</div></details>';
+    return '<div class="resume-export" role="group" aria-label="下载简历 PDF"><span>简历 PDF</span>'
+      + '<a href="../downloads/resume-portfolio.pdf" download="潘静-简历-个人志版.pdf">个人志版</a>'
+      + '<a href="../downloads/resume.pdf" download="潘静-简历-标准投递版.pdf">标准投递版</a>'
+      + '<a href="../downloads/resume-compact.pdf" download="潘静-简历-精简版.pdf">一页精简版</a>'
+      + '</div>';
   }
 
   function about(a) {
@@ -212,6 +202,7 @@
       + '<h2 class="contact-title reveal" data-delay="1">' + esc(c.title) + '</h2>'
       + '<p class="contact-desc reveal" data-delay="2">' + esc(c.desc) + '</p>'
       + '<div class="contact-links reveal" data-delay="3">' + links + '</div>'
+      + resumeExport()
       + '</div></section>';
   }
 
