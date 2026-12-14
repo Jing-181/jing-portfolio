@@ -42,9 +42,9 @@
     }
   ],
   "records": {
-    "file": "workouts-2026-12-13.json",
-    "sessions": 79,
-    "latest": "2026-12-11",
+    "file": "workouts-2026-12-14.json",
+    "sessions": 80,
+    "latest": "2026-12-13",
     "legacy": 2
   },
   "days": [
