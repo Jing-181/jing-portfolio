@@ -42,12 +42,20 @@
     }
   ],
   "records": {
-    "file": "workouts-2026-12-17.json",
-    "sessions": 83,
-    "latest": "2026-12-16",
+    "file": "workouts-2026-12-18.json",
+    "sessions": 84,
+    "latest": "2026-12-17",
     "legacy": 2
   },
   "days": [
+    {
+      "date": "2026-12-17",
+      "title": "腿日",
+      "part": "腿",
+      "metric": "6 个动作 · 90 分钟",
+      "note": "undefined 0 kg × 8 / 20 kg × 8 / 40 kg × 8 / 60 kg × 8 / 60 kg × 8 / 60 kg × 8\nundefined 26 kg × 10 / 26 kg × 10 / 26 kg × 10\nundefined 52 kg × 8 / 52 kg × 8 / 52 kg × 8\nundefined 65.9 kg × 8 / 65.9 kg × 8 / 65.9 kg × 8\nundefined 65.9 kg × 8 / 65.9 kg × 8 / 65.9 kg × 8\nundefined 59 kg × 8 / 59 kg × 8",
+      "tags": []
+    },
     {
       "date": "2026-12-15",
       "title": "胸日",
@@ -62,14 +70,6 @@
       "part": "背",
       "metric": "5 个动作 · 53 分钟",
       "note": "引体向上 助力 25 kg × 8 / 助力 25 kg × 8 / 助力 25 kg × 8 / 助力 25 kg × 8\n高位下拉（宽握） 52.3 kg × 8 / 52.3 kg × 8 / 52.3 kg × 8\n坐姿绳索划船（窄握） 68.1 kg × 8 / 65.8 kg × 5 / 59.1 kg × 3 / 59.1 kg × 8\n单臂哑铃划船 26 kg × 10 / 26 kg × 10 / 26 kg × 10\n哑铃弯举 12 kg × 8 / 12 kg × 8",
-      "tags": []
-    },
-    {
-      "date": "2026-12-10",
-      "title": "腿日",
-      "part": "腿",
-      "metric": "5 个动作 · 95 分钟",
-      "note": "杠铃深蹲 70 kg × 5 / 70 kg × 5 / 70 kg × 5\n单腿罗马尼亚硬拉 26 kg × 8 / 20 kg × 8 / 20 kg × 8\n哑铃高脚杯深蹲 26 kg × 10 / 26 kg × 10 / 26 kg × 10\n跑步机 30 分钟\n保加利亚分腿蹲 36 kg × 10 / 36 kg × 10 / 36 kg × 10",
       "tags": []
     },
     {
@@ -163,35 +163,35 @@
       "tags": []
     },
     {
+      "name": "leg_curl",
+      "part": "",
+      "load": "65.9 kg",
+      "meta": "8 次为主 · 3 组",
+      "note": "最近 2026-12-17　65.9 kg × 8 / 65.9 kg × 8 / 65.9 kg × 8",
+      "tags": []
+    },
+    {
+      "name": "leg_extension",
+      "part": "",
+      "load": "65.9 kg",
+      "meta": "8 次为主 · 3 组",
+      "note": "最近 2026-12-17　65.9 kg × 8 / 65.9 kg × 8 / 65.9 kg × 8",
+      "tags": []
+    },
+    {
+      "name": "bulgarian_split_squat",
+      "part": "",
+      "load": "52 kg",
+      "meta": "8 次为主 · 3 组",
+      "note": "最近 2026-12-17　52 kg × 8 / 52 kg × 8 / 52 kg × 8",
+      "tags": []
+    },
+    {
       "name": "反向蝴蝶机",
       "part": "后束",
       "load": "32 kg",
       "meta": "15 次为主 · 3 组",
       "note": "最近 2026-11-27　31.8 kg × 15 / 31.8 kg × 12 / 31.8 kg × 8",
-      "tags": []
-    },
-    {
-      "name": "腿弯举",
-      "part": "腿",
-      "load": "65.9 kg",
-      "meta": "10 次为主 · 3 组",
-      "note": "最近 2026-12-04　65.8 kg × 8 / 65.9 kg × 10 / 65.9 kg × 10",
-      "tags": []
-    },
-    {
-      "name": "腿屈伸",
-      "part": "腿",
-      "load": "65.9 kg",
-      "meta": "10 次为主 · 3 组",
-      "note": "最近 2026-12-04　65.9 kg × 8 / 65.9 kg × 10 / 65.9 kg × 10",
-      "tags": []
-    },
-    {
-      "name": "保加利亚分腿蹲",
-      "part": "腿",
-      "load": "40 kg",
-      "meta": "10 次为主 · 3 组",
-      "note": "最近 2026-12-10　36 kg × 10 / 36 kg × 10 / 36 kg × 10",
       "tags": []
     }
   ],
